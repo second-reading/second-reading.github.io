@@ -139,6 +139,11 @@
       <a class="btn soon" data-demo href="#get" aria-disabled="true">Free demo coming soon</a>
       <a class="btn soon" href="#get" aria-disabled="true">Coming soon to itch.io</a>
     </p>
+    <!-- itch.io's own widget for the game. Hidden (and so never loaded, loading=lazy) while the itch.io
+         page is a draft, since visitors would see an error: take out hidden when it goes public. -->
+    <div class="itch-widget" data-itch hidden>
+      <iframe src="https://itch.io/embed/5089549?linkback=true" width="552" height="167" loading="lazy" title="Fatal Exception on itch.io"><a href="https://secondreading.itch.io/fatal-exception">Fatal Exception by Second Reading</a></iframe>
+    </div>
     <p class="small" data-demo hidden><a href="demo/fatal-exception-demo.zip" download>Or download the demo to play offline</a> (a zip: unzip it and open index.html in your browser)</p>
     <!-- The sign-up: each address is emailed to hello@secondreading.games by FormSubmit (formsubmit.co),
          a form-to-email relay; there's no list anywhere but that inbox. The script at the foot of the
