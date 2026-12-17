@@ -1,5 +1,5 @@
 {
-  "version": "0.9.3 beta",
+  "version": "1.0.0",
   "url": "https://secondreading.itch.io/fatal-exception",
-  "notes": ""
+  "notes": "The game checks for updates when it starts (once, a few seconds in) and shows a New version button in the title bar when there is one. Settings, Check for updates switches it off."
 }
